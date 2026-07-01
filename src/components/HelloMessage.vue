@@ -11,7 +11,6 @@
 <template>
     <div class="container" > 
         <h1>HELLO WORLD</h1>  
-        <br>
         <p>{{ nama }}</p>   
     </div>
 </template>
@@ -25,6 +24,6 @@
         box-shadow: 10px 10px;
         border-radius: 10px;
         text-align: center;
-        margin: 10px;
+        margin: 50px;
         }
 </style>

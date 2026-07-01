@@ -29,6 +29,6 @@
         box-shadow: 10px 10px;
         border-radius: 10px;
         text-align: center;
-        margin: 10px;
+        margin: 20px;
         }    
  </style>

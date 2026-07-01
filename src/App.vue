@@ -6,6 +6,7 @@ import MyHeader from './components/MyHeader.vue';
 <template>
 <HelloMessage />
 <HelloMessage nama="Clould Computing"/>
+<HelloMessage nama="Clould Computing 1"/>
 <MyHeader/>
 </template>
 
